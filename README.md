@@ -27,6 +27,6 @@ L'installateur n'est pas signé numériquement : Windows SmartScreen peut affich
 
 | Dépôt | Contenu |
 |---|---|
-| `anomaly-navigateur` | Code source du navigateur (privé) |
+| `proget-anomaly-pour-terminal` | Code source du navigateur (privé) |
 | `anomaly-releases` (celui-ci) | Installateurs publiés |
 | [`site-web-Anomaly`](https://github.com/Lucas66555/site-web-Anomaly) | Site de téléchargement, en ligne sur https://navigateuranomaly.netlify.app |
