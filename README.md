@@ -1,6 +1,6 @@
 # anomaly-releases
 
-Installateurs Windows publiés du navigateur **Anomaly**. Ce dépôt ne contient pas de code : les fichiers sont attachés aux [releases](https://github.com/Lucas66555/anomaly-releases/releases).
+Installateurs Windows publiés du navigateur **Anomaly** — site officiel : https://navigateuranomaly.netlify.app. Ce dépôt ne contient pas de code : les fichiers sont attachés aux [releases](https://github.com/Lucas66555/anomaly-releases/releases).
 
 ## Télécharger
 
@@ -27,6 +27,6 @@ L'installateur n'est pas signé numériquement : Windows SmartScreen peut affich
 
 | Dépôt | Contenu |
 |---|---|
-| `proget-anomaly-pour-terminal` | Code source du navigateur (privé) |
+| `anomaly-navigateur` | Code source du navigateur (privé) |
 | `anomaly-releases` (celui-ci) | Installateurs publiés |
-| [`site-web-Anomaly`](https://github.com/Lucas66555/site-web-Anomaly) | Site de téléchargement |
+| [`site-web-Anomaly`](https://github.com/Lucas66555/site-web-Anomaly) | Site de téléchargement, en ligne sur https://navigateuranomaly.netlify.app |
