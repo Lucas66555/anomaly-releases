@@ -4,25 +4,26 @@ Installateurs Windows publiés du navigateur **Anomaly** — site officiel : htt
 
 ## Télécharger
 
-Dernière version : **1.1.1** (18 décembre 2026) — [notes de version](notes/v1.1.1.md)
+Dernière version : **1.2.0** — [notes de version](notes/v1.2.0.md)
 
-- Fichier : [`Anomaly-Setup-1.1.1.exe`](https://github.com/Lucas66555/anomaly-releases/releases/download/v1.1.1/Anomaly-Setup-1.1.1.exe) — 114 Mo, Windows 10 / 11
-- SHA-256 : `654e1657307e4fcb15f0ced414d17da8044c83eb44e4e87814bca0a55be769d8`
+- Fichier : [`Anomaly-Setup-1.2.0.exe`](https://github.com/Lucas66555/anomaly-releases/releases/download/v1.2.0/Anomaly-Setup-1.2.0.exe) — 115 Mo, Windows 10 / 11
+- SHA-256 : `a9ab95db2848e52cdf3bdbf63ee73d055c3da120e995cea1d82f427ae9ddb44e`
 
 Vérification sous Windows, dans le dossier du fichier :
 
 ```
-certutil -hashfile Anomaly-Setup-1.1.1.exe SHA256
+certutil -hashfile Anomaly-Setup-1.2.0.exe SHA256
 ```
 
 L'installateur n'est pas signé numériquement : Windows SmartScreen peut afficher « Windows a protégé votre ordinateur ». Clique sur *Informations complémentaires*, puis *Exécuter quand même*.
 
-La version 1.1.1 s'installe par-dessus la 1.0 : onglets, favoris, historique et réglages sont conservés.
+La version 1.2.0 s'installe par-dessus la 1.1 ou la 1.0 : onglets, favoris, historique et réglages sont conservés.
 
 ### Versions précédentes
 
 | Version | Date | Fichier | SHA-256 |
 |---|---|---|---|
+| 1.1.1 | 18 décembre 2026 | [`Anomaly-Setup-1.1.1.exe`](https://github.com/Lucas66555/anomaly-releases/releases/download/v1.1.1/Anomaly-Setup-1.1.1.exe) (114 Mo) | `654e1657307e4fcb15f0ced414d17da8044c83eb44e4e87814bca0a55be769d8` |
 | 1.0.0 | 17 novembre 2026 | [`Anomaly-Setup-1.0.0.exe`](https://github.com/Lucas66555/anomaly-releases/releases/download/v1.0.0/Anomaly-Setup-1.0.0.exe) (115 Mo) | `592ef8b89e01ce9d0c48ec77ae268dfea2c4b6691dddceac90bcbbc0fdeba610` |
 
 ## Publier une nouvelle version
