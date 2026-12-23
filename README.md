@@ -15,7 +15,10 @@ Vérification sous Windows, dans le dossier du fichier :
 certutil -hashfile Anomaly-Setup-1.3.0.exe SHA256
 ```
 
-L'installateur n'est pas signé numériquement : Windows SmartScreen peut afficher « Windows a protégé votre ordinateur ». Clique sur *Informations complémentaires*, puis *Exécuter quand même*.
+L'installateur n'est pas signé numériquement. Windows peut donc réagir de deux façons :
+
+- **« Windows a protégé votre ordinateur » :** clique sur *Informations complémentaires*, puis *Exécuter quand même*.
+- **« Le Contrôle intelligent des applications a bloqué… » (Windows 11) :** il n'y a pas de bouton pour continuer, l'installation est impossible. Ne désactive pas cette protection pour Anomaly : une version Microsoft Store, sans avertissement, est en préparation.
 
 La version 1.3.0 s'installe par-dessus les précédentes : onglets, favoris, historique et réglages sont conservés. À partir de la 1.3, Anomaly se met à jour tout seul depuis ce dépôt.
 
