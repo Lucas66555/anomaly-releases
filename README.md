@@ -6,8 +6,8 @@ Installateurs Windows publiés du navigateur **Anomaly** — site officiel : htt
 
 Dernière version : **1.3.0** — [notes de version](notes/v1.3.0.md)
 
-- Fichier : [`Anomaly-Setup-1.3.0.exe`](https://github.com/Lucas66555/anomaly-releases/releases/download/v1.3.0/Anomaly-Setup-1.3.0.exe) — TAILLE_130 Mo, Windows 10 / 11
-- SHA-256 : `EMPREINTE_130`
+- Fichier : [`Anomaly-Setup-1.3.0.exe`](https://github.com/Lucas66555/anomaly-releases/releases/download/v1.3.0/Anomaly-Setup-1.3.0.exe) — 117 Mo, Windows 10 / 11
+- SHA-256 : `2922e8d57683bd8a40ac33c3cde0ce6b51be060d66e9b7d61e36b026a74ec049`
 
 Vérification sous Windows, dans le dossier du fichier :
 
