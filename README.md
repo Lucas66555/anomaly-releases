@@ -4,15 +4,15 @@ Installateurs Windows publiés du navigateur **Anomaly** — site officiel : htt
 
 ## Télécharger
 
-Dernière version : **1.3.1** — [notes de version](notes/v1.3.1.md)
+Dernière version : **1.3.2** — [notes de version](notes/v1.3.2.md)
 
-- Fichier : [`Anomaly-Setup-1.3.1.exe`](https://github.com/Lucas66555/anomaly-releases/releases/download/v1.3.1/Anomaly-Setup-1.3.1.exe) — 117 Mo, Windows 10 / 11
-- SHA-256 : `275808a9ec7c69096f6ecd27d5f581012970d2478230e28d4e3ed048f65830a5`
+- Fichier : [`Anomaly-Setup-1.3.2.exe`](https://github.com/Lucas66555/anomaly-releases/releases/download/v1.3.2/Anomaly-Setup-1.3.2.exe) — 117 Mo, Windows 10 / 11
+- SHA-256 : `1c71d8e3394aac761b15cdd6707e47944088c3e92bd3728e0fe8fd2ac7ceed9b`
 
 Vérification sous Windows, dans le dossier du fichier :
 
 ```
-certutil -hashfile Anomaly-Setup-1.3.1.exe SHA256
+certutil -hashfile Anomaly-Setup-1.3.2.exe SHA256
 ```
 
 L'installateur n'est pas signé numériquement. Windows peut donc réagir de deux façons :
@@ -20,7 +20,7 @@ L'installateur n'est pas signé numériquement. Windows peut donc réagir de deu
 - **« Windows a protégé votre ordinateur » :** clique sur *Informations complémentaires*, puis *Exécuter quand même*.
 - **« Le Contrôle intelligent des applications a bloqué… » (Windows 11) :** il n'y a pas de bouton pour continuer, l'installation est impossible. Ne désactive pas cette protection pour Anomaly : une version Microsoft Store, sans avertissement, est en préparation.
 
-La version 1.3.1 s'installe par-dessus les précédentes : onglets, favoris, historique et réglages sont conservés. À partir de la 1.3, Anomaly se met à jour tout seul depuis ce dépôt.
+La version 1.3.2 s'installe par-dessus les précédentes : onglets, favoris, historique et réglages sont conservés. À partir de la 1.3, Anomaly se met à jour tout seul depuis ce dépôt.
 
 ### Versions précédentes
 
